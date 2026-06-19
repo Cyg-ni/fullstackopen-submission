@@ -1,23 +1,34 @@
-const Hello = (props) => {
+
+const Header = () => {
+    const Header = () => {
+    return (
+      <h1></h1>
+      )
+    }
+  }
+
+const Content = (number) => {
+      return (
+        <p></p>
+      )
+    }
+
+const Total = () => {
+      return (
+        <h1></h1>
+      )
+    }
+
+
+const App = () => {
   return (
     <div>
-      <p> Hello {props.name}, you are {props.age} years old </p>
+      <Header course={course} />
+      <Content />
+      <Total  />
     </div>
   )
 }
-
-const App = () => {
-  const name = 'Peter'
-  const age = 10
-  return (
-    <>
-      <h1> Greetings </h1>
-      <Hello name='Maya' age={26+10}/>
-      <Hello name={name} age={age}/>
-
-    </>
-    
-  )
-}
+  
 
 export default App
